@@ -1,0 +1,127 @@
+/* ESTILOS GERAIS - Configuração básica de toda página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* ESTILOS DOS BOTÕES */
+button {
+    padding: 12px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #555;
+    transform: scale(1.05);
+}
+
+/* ESTILOS DO CAMPO DE FILTRO */
+input[type="text"] {
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* ESTILOS DO CONTAINER DE GATOS */
+.container-gatos {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+.gato-item {
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.gato-item:hover {
+    transform: translateY(-2px);
+}
+.gato-item img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    height: 180px;
+}
+.gato-item .info {
+    padding: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 76px;
+}
+.gato-item .info h2 {
+    margin: 0;
+    font-size: 1rem;
+    text-align: center;
+}
+/* ATIVIDADE 4: Cor vermelha para gatos que soltam pelo */
+.gato-item.vermelho {
+    background-color: #ff6b6b !important;
+    color: white;
+}
+.gato-item.vermelho .info {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+/* ATIVIDADE 5: Cor azul para gatos dos EUA */
+.gato-item.azul {
+    background-color: #4a90e2 !important;
+    color: white;
+}
+.gato-item.azul .info {
+    background-color: #4a90e2;
+    color: white;
+}
+
+/* ATIVIDADE 6: Cor roxa para gatos filtrados */
+.gato-item.roxo {
+    background-color: #9b59b6 !important;
+    color: white;
+}
+.gato-item.roxo .info {
+    background-color: #9b59b6;
+    color: white;
+}
+
+/* Responsivo para telas pequenas */
+@media (max-width: 600px) {
+    .container-gatos {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

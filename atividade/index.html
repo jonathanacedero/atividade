@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Gatos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ATIVIDADE 1: Criar um elemento div com id "gatos" -->
+    <!-- Este div vai conter todos os gatos da galeria -->
+    <main>
+        <h1>🐱 Galeria de Gatos</h1>
+        
+        <!-- ATIVIDADE 4: Botão para pintar de vermelho os gatos que soltam pelo -->
+        <!-- Quando clicado, todos os gatos que soltam pelo ficam vermelhos -->
+        <button id="btnShed">🔴 Pintar Vermelho: Gatos que Soltam Pelo</button>
+        
+        <!-- ATIVIDADE 5: Botão para pintar de azul os gatos de origem EUA -->
+        <!-- Quando clicado, todos os gatos dos EUA ficam azuis -->
+        <button id="btnUSA">🔵 Pintar Azul: Gatos dos EUA</button>
+        
+        <!-- ATIVIDADE 6: Campo de texto + botão para filtrar gatos -->
+        <!-- O usuário digita algo (raça, origem ou temperamento) e filtra -->
+        <!-- Os gatos encontrados ficam roxos -->
+        <div style="margin: 20px 0;">
+            <input 
+                id="campoFiltro" 
+                type="text" 
+                placeholder="Digite: raça, origem ou temperamento"
+                style="padding: 10px; font-size: 16px; width: 300px;"
+            >
+            <button id="btnFiltrar" style="padding: 10px 20px; font-size: 16px;">
+                🔍 Filtrar
+            </button>
+        </div>
+        
+        <!-- ATIVIDADE 1 e 2: Este é o div que vai receber todos os gatos -->
+        <!-- Cada gato vai ter uma imagem (ATIVIDADE 2) -->
+        <!-- Quando clicar em um gato, aparece um alerta (ATIVIDADE 3) -->
+        <div id="gatos" class="container-gatos"></div>
+    </main>
+    
+    <!-- Importar o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
